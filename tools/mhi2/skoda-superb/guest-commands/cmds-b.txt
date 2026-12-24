@@ -1,0 +1,4 @@
+echo MARK_B; grep -n -e 'Append jar' -e 'NavActiveIgnore' -e 'verbose' -e '^\$J9' -e 'MIB patch' /mnt/app/eso/hmi/lsd/lsd.sh; cat /tmp/mibpatch-boot.txt; echo MARK_B_END
+sh /net/mmx/fs/sda0/mibpatch/status.sh
+sh /net/mmx/fs/sda0/mibpatch/install.sh
+echo MARK_B2; grep -n -e 'Append jar' -e 'NavActiveIgnore' -e '^\$J9' -e 'MIB patch' /mnt/app/eso/hmi/lsd/lsd.sh; sed -n '$=' /mnt/app/eso/hmi/lsd/lsd.sh; ls /fs/sda0/mibpatch; cat /fs/sda0/mibpatch/log.txt; echo MARK_B2_END

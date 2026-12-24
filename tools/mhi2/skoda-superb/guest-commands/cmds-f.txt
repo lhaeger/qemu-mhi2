@@ -1,0 +1,4 @@
+echo MARK_RAW; df -k; ls -d /net/rcc/mnt/efs-persist /mnt/ols /mnt/ols/rcc; echo MARK_RAW_END
+sh /net/mmx/fs/sda0/mibpatch/dab.sh
+sh /net/mmx/fs/sda0/mibpatch/dab.sh
+echo MARK_HIST; cat /fs/sda0/mibpatch/dab-storage.log; echo MARK_HIST_END

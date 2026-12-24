@@ -1,0 +1,2 @@
+sh /net/mmx/fs/sda0/mibpatch/dab.sh
+echo MARK_HIST; cat /fs/sda0/mibpatch/dab-storage.log; echo MARK_HIST_END

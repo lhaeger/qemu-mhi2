@@ -1,0 +1,2 @@
+echo MARK_FDS; pidin -P j9 fds | grep -e jar -e jxe -e zip; echo MARK_FDS_END
+mount -uw /mnt/app; grep -v -e '-verbose:class -verbose:dynload' /mnt/app/eso/hmi/lsd/lsd.sh > /tmp/lsd.new && cp /tmp/lsd.new /mnt/app/eso/hmi/lsd/lsd.sh; sync; echo MARK_C; grep -c verbose:dynload /mnt/app/eso/hmi/lsd/lsd.sh; echo MARK_C_END

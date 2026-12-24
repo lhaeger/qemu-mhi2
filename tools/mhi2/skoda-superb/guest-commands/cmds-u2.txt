@@ -1,0 +1,4 @@
+sh /net/mmx/fs/sda0/mibpatch/status.sh
+sh /net/mmx/fs/sda0/mibpatch/install.sh
+sh /net/mmx/fs/sda0/mibpatch/status.sh
+echo MARK_J; ls /mnt/app/eso/hmi/lsd/jars; grep -n "MIBPATCH_NAME in" /mnt/app/eso/hmi/lsd/lsd.sh; echo MARK_J_END

@@ -1,0 +1,3 @@
+sh /net/mmx/fs/sda0/mibpatch/status.sh
+sh /net/mmx/fs/sda0/mibpatch/remove.sh
+echo MARK_E; sh /net/mmx/fs/sda0/mibpatch/remove.sh; sh /net/mmx/fs/sda0/mibpatch/status.sh; ls /mnt/app/eso/hmi/lsd/jars; grep -n -e 'MIB' -e 'Append jar' -e 'NavActive' /mnt/app/eso/hmi/lsd/lsd.sh | grep -v -e MIBCFG -e VWHMIBASE -e MIBRES -e MIBTestDebug -e 'MIB Logging'; echo MARK_E_END

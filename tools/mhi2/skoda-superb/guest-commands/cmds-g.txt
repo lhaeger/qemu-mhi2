@@ -1,0 +1,4 @@
+mkdir -p /mnt/ols/rcc/epg/sub; cp /mnt/app/eso/hmi/lsd/lsd.sh /mnt/ols/rcc/epg/a; cp /mnt/app/eso/hmi/lsd/lsd.sh.mibpatch-orig /mnt/ols/rcc/epg/sub/b; cp /fs/sda0/mibpatch/PinchFollow.jar "/mnt/ols/rcc/epg/sub/c d"; echo MARK_EPG; ls -lR /mnt/ols/rcc/epg; echo MARK_EPG_END
+sh /net/mmx/fs/sda0/mibpatch/dab.sh
+echo MARK_HIST; cat /fs/sda0/mibpatch/dab-storage.log; echo MARK_HIST_END
+rm -f /mnt/ols/rcc/epg/a /mnt/ols/rcc/epg/sub/b "/mnt/ols/rcc/epg/sub/c d"; rmdir /mnt/ols/rcc/epg/sub /mnt/ols/rcc/epg /mnt/ols/rcc; ls -a /mnt/ols

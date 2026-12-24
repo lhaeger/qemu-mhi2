@@ -1,0 +1,7 @@
+echo MARK_ENV; ls -d /net/mmx/mnt/app /net/mmx/fs/sda0/mibpatch; ls -l /ifs/lsd.jxe; ls /proc/boot | grep -x mount; ls /sbin | grep -x mount; echo MARK_ENV_END
+sh /net/mmx/fs/sda0/mibpatch/status.sh
+sh /net/mmx/fs/sda0/mibpatch/install.sh
+echo MARK_RERUN; sh /net/mmx/fs/sda0/mibpatch/install.sh
+sh /net/mmx/fs/sda0/mibpatch/status.sh
+echo MARK_LSD; grep -n -e MIB -e '^\$J9' -e '^BOOTCLASSPATH=' /mnt/app/eso/hmi/lsd/lsd.sh; ls -l /mnt/app/eso/hmi/lsd/ /mnt/app/eso/hmi/lsd/jars; echo MARK_LSD_END
+mount -uw /mnt/app; cp /fs/sda0/test/NavActiveIgnore.jar /mnt/app/eso/hmi/lsd/jars/; sed '/^info "lsd.sh J9 started"/r /fs/sda0/test/mibline.txt' /mnt/app/eso/hmi/lsd/lsd.sh > /tmp/lsd.new && cp /tmp/lsd.new /mnt/app/eso/hmi/lsd/lsd.sh; echo MARK_MIB; grep -n -B1 -A3 'Append jar' /mnt/app/eso/hmi/lsd/lsd.sh; echo MARK_MIB_END
