@@ -13,6 +13,9 @@ cmd += wireless_arguments()
 # events to turn on, as QEMU's -trace takes them.
 if os.environ.get('MHI2_TRACE'):
  cmd += ['-trace', 'enable='+os.environ['MHI2_TRACE']+',file='+os.environ.get('MHI2_TRACE_FILE','/tmp/mhi2-qemu-trace.log')]
+# Local experiment: optional card in the first removable SD reader.
+if os.environ.get('MHI2_SD1'):
+ cmd += ['-drive', 'if=sd,index=1,format=raw,file='+os.environ['MHI2_SD1']]
 if os.environ.get('MHI2_OSCILLATOR_12MHZ') == '1':
  cmd += ['-global', 'tegra30-clk.oscillator-12mhz=on']
 import json,stat
